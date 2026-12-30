@@ -22,6 +22,12 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
+Ability emblems
+
+Figures by Lorc, Delapouite, Caro Asercion, Carl Olsen, DarkZaitzev and Zeromancer from https://game-icons.net,
+licensed CC BY 3.0, https://creativecommons.org/licenses/by/3.0/ (the heart by Zeromancer: CC0). Shaded and coloured for Wyrmreach.
+
+
 Parts used inside Godot Engine:
 
 Godot Engine

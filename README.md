@@ -19,8 +19,10 @@ You need this only once. Open the launcher, press **Install**, then **Play**. Wh
 
 ## Play together
 
-You need to be on the same home network and have the same version. One person ticks **Let others on my network join** and presses **Play**; Esc shows their address. Everyone else types that address and presses **Join**.
+**Online:** press **Play online**, type the address you got from whoever runs the world, and make an account. Write down the recovery code it shows you.
+
+**At home:** you need to be on the same network and have the same version. Press **Home world**. One person ticks **Let others on my network join** and presses **Play**; Esc shows their address. Everyone else types that address and presses **Join**.
 
 ## Made with
 
-[Godot Engine](https://godotengine.org) and [Graphyti Characters](https://github.com/Graphyti/graphyti-characters-plugin) for part of the character motion. Licences are in [LICENSES.txt](LICENSES.txt).
+[Godot Engine](https://godotengine.org) and [Graphyti Characters](https://github.com/Graphyti/graphyti-characters-plugin) for part of the character motion. Ability emblems by Lorc, Delapouite, Caro Asercion, Carl Olsen, DarkZaitzev and Zeromancer from [game-icons.net](https://game-icons.net), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), shaded for this game. Licences are in [LICENSES.txt](LICENSES.txt).
