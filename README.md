@@ -1,6 +1,6 @@
 # Wyrmreach
 
-An online open-world adventure for you and your friends. Eight classes, giant bosses, dungeons, faction wars, guilds, duels, a market, mounts, wings and costumes.
+An online open-world adventure for you and your friends. Eight classes that grow into 32 more, eight lands, giant bosses, dungeons, faction wars, guilds, duels, a market, mounts, wings and costumes.
 
 ![A party meets the Cinder Wyrm](scene.jpg)
 
